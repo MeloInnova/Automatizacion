@@ -1,0 +1,170 @@
+{
+  "cuestionario": "Puntos geometricos",
+  "preguntas": [
+    {
+      "numero": 1,
+      "enunciado": "Que conjunto de puntos define una circunferencia?",
+      "opciones": [
+        "Puntos equidistantes de un centro",
+        "Puntos que forman una recta",
+        "Puntos a diferentes alturas",
+        "Puntos con pendiente constante"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 2,
+      "enunciado": "El lugar geometrico de los puntos cuya distancia a un foco y a una directriz es igual es:",
+      "opciones": [
+        "Parabola",
+        "Elipse",
+        "Circunferencia",
+        "Linea recta"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 3,
+      "enunciado": "Una elipse con eje vertical mas largo tiene como ecuacion:",
+      "opciones": [
+        "x^2/4 + y^2/9 = 1",
+        "x^2/9 + y^2/4 = 1",
+        "x^2 + y^2 = 1",
+        "(x-h)^2 + (y-k)^2 = r^2"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 4,
+      "enunciado": "Las inecuaciones con dos incognitas permiten:",
+      "opciones": [
+        "Representar regiones del plano",
+        "Definir solo una linea recta",
+        "Encontrar raices de funciones",
+        "Calcular areas sombreadas exactas"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 5,
+      "enunciado": "Una trayectoria de proyectil se modela con:",
+      "opciones": [
+        "Una parabola",
+        "Una elipse",
+        "Una circunferencia",
+        "Linea recta"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 6,
+      "enunciado": "x^2 + y^2 menor o igual 225 representa:",
+      "opciones": [
+        "Una region circular",
+        "El exterior de un circulo",
+        "El interior de una parabola",
+        "Una recta que corta en (5,5)"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 7,
+      "enunciado": "Que indica el vertice de una parabola que modela un proyectil?",
+      "opciones": [
+        "Altura maxima alcanzada",
+        "Inicio del movimiento",
+        "Tiempo de vuelo",
+        "Velocidad inicial"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 8,
+      "enunciado": "La condicion m1 multiplicado m2 = -1 indica que dos rectas son:",
+      "opciones": [
+        "Perpendiculares",
+        "Paralelas",
+        "Iguales",
+        "Tangentes"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 9,
+      "enunciado": "El area del sector circular depende de:",
+      "opciones": [
+        "El angulo y el radio",
+        "La distancia entre focos",
+        "La longitud del eje menor",
+        "La pendiente"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 10,
+      "enunciado": "Que representa la inecuacion x + y menor o igual 10 en el plano?",
+      "opciones": [
+        "Una region debajo de la recta",
+        "Una recta que corta en (5,5)",
+        "Una zona de cobertura circular",
+        "Un triangulo"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 11,
+      "enunciado": "Que forma tiene la grafica de una funcion cuadratica en el plano cartesiano?",
+      "opciones": [
+        "Una parabola",
+        "Una elipse",
+        "Una circunferencia",
+        "Linea recta"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 12,
+      "enunciado": "Cual es el significado geometrico de la ecuacion (x-h)^2 + (y-k)^2 = r^2?",
+      "opciones": [
+        "Es una circunferencia",
+        "Es una elipse",
+        "Es una parabola",
+        "Es una linea recta"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 13,
+      "enunciado": "En una elipse, el eje mayor es el segmento:",
+      "opciones": [
+        "Que pasa por los dos focos",
+        "Que une cualquier punto con el centro",
+        "Que esta siempre en el eje x",
+        "Que determina la pendiente"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 14,
+      "enunciado": "La condicion para que dos rectas sean perpendiculares es:",
+      "opciones": [
+        "m1 multiplicado m2 = -1",
+        "m1 = m2",
+        "m1 + m2 = 0",
+        "m1 - m2 = 90"
+      ],
+      "respuesta_correcta": 1
+    },
+    {
+      "numero": 15,
+      "enunciado": "Que representa graficamente la inecuacion (x-2)^2 + (y+1)^2 mayor o igual 9?",
+      "opciones": [
+        "El exterior de una circunferencia",
+        "El interior de una parabola",
+        "Una region sombreada",
+        "Una zona de cobertura circular"
+      ],
+      "respuesta_correcta": 1
+    }
+  ]
+}
