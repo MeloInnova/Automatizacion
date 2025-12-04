@@ -3,7 +3,7 @@ from google import genai
 from api_key_google import API_GOOGLE as kg
 
 # Cargar el documento
-ruta_word = Document("Juego2.docx")
+ruta_word = Document("j7FS.docx")
 
 json_estructura = """{
   "cuestionario": "Nombre del cuestionario",

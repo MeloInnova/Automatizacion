@@ -1,0 +1,23 @@
+{
+  "nombre_del_juego": "",
+  "instruccion": "",
+  "preguntas": [
+    {
+      "pregunta": "",
+      "respuesta": ""
+    }
+  ]
+}
+
+
+{
+  "nombre_del_juego": "",
+  "instruccion": "",
+  "preguntas": [
+    {
+      "pregunta": "",
+      "respuesta": "",
+      "opciones": ["Verdadero", "Falso"], 
+    }
+  ]
+}

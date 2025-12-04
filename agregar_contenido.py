@@ -126,7 +126,7 @@ def leer_json(json_a_leer):
 if __name__ == "__main__":
 
     #AI
-    w = Word(Document("Juego2.docx"))
+    w = Word(Document("j7FS.docx"))
     res = w.Trabajar_con_word()
     
     con = Consultas()
